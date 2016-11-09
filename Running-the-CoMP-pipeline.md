@@ -1,6 +1,6 @@
 ## The configuration file
 
-The configuration file specifies how the pipeline will run, including the locations of the raw data and processed data, as well as the steps the pipeline should take, i.e., turn off the various steps of the pipeline such as producing L1 output, performing the GBU analysis, or producing each individual type of L2 product.
+The configuration file specifies how the pipeline will run and must be specified in order to run the pipeline. It includes the locations of the raw data and processed data, as well as the steps the pipeline should take, i.e., turn off the various steps of the pipeline such as producing L1 output, performing the GBU analysis, or producing each individual type of L2 product.
 
 See the file `config/comp.user.machine.flags.cfg` for documentation of each option available in the configuration file.
 
