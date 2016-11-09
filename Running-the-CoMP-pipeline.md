@@ -4,7 +4,7 @@ The configuration file specifies how the pipeline will run and must be specified
 
 The configuration file is broken into several section of related options. See the file `config/comp.user.machine.flags.cfg` for documentation of each option available in the configuration file, including whether it has a default value if it is not specified.
 
-The "processing" section is particularly important because it specifies the location of the raw data to process and the location to create the processed data.
+The "processing" section is particularly important because it specifies the location of the raw data and the directory for storing the processed output.
 
     [processing]
     # The parent directory of the datedir directories containing the raw data files.
