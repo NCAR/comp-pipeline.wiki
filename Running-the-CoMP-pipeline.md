@@ -1,5 +1,10 @@
 # The configuration file
 
+The configuration file specifies how the pipeline will run, including the locations of the raw data and processed data, as well as the steps the pipeline should take, i.e., turn off the various steps of the pipeline such as producing L1 output, performing the GBU analysis, or producing each individual type of L2 product.
+
+See the file `config/comp.user.machine.flags.cfg` for documentation of each option available in the configuration file.
+
+
 # Starting the pipeline
 
 ## The production pipeline
@@ -7,6 +12,9 @@
 The production pipeline is run via a script in the root directory of the comp-pipeline repo that uses the default production configuration file. To run the pipeline, simply call it:
 
     $ comp_run_pipeline.sh
+
+This script is called via a cron job to process the CoMP data.
+
 
 ## The development pipeline
 
